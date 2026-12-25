@@ -66,6 +66,7 @@ export const projects: Record<Project['id'], Project> = {
     points: [
       'A home-screen widget you can tick and undo without opening the app.',
       'A separate reminder for each prayer, from a quiet notification to the full azaan.',
+      'A Qibla compass that tells you which way to turn, and warns you when metal is confusing it.',
       'Prayers stay locked until their time arrives, so you can only tick what has started.',
     ],
     tags: ['Flutter', 'Dart', 'Kotlin', 'Android widget'],
@@ -74,7 +75,8 @@ export const projects: Record<Project['id'], Project> = {
     shots: [
       { src: '/projects/prayer-tracker/home-screen.webp', alt: "Prayer Tracker home screen with the week and today's prayers" },
       { src: '/projects/prayer-tracker/widget.webp', alt: 'Prayer Tracker widget with five circles to tick' },
-      { src: '/projects/prayer-tracker/reminder-setting.webp', alt: 'Prayer Tracker reminder settings for each prayer' },
+      { src: '/projects/prayer-tracker/qibla.webp', alt: 'Prayer Tracker Qibla compass saying which way to turn' },
+      { src: '/projects/prayer-tracker/settings.webp', alt: 'Prayer Tracker settings with a reminder for each prayer' },
     ],
   },
   'job-fit': {
